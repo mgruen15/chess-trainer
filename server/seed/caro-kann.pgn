@@ -1,0 +1,56 @@
+[Event "Caro-Kann Defence"]
+[ChapterName "Advance Variation (3.e5)"]
+[Orientation "black"]
+
+{ The Caro-Kann: a solid answer to 1.e4. We challenge the center with ...c6 and ...d5. Unlike the French, our light-squared bishop gets out before we play ...e6. }
+1. e4 c6 { Prepares ...d5 so we can recapture with the c-pawn if White takes. [%cal Gc6d5] }
+2. d4 d5 { Challenges e4 directly. }
+3. e5 { The Advance Variation: White gains space and locks the center. } Bf5 { Key idea: the bishop goes outside the pawn chain BEFORE ...e6. (3...c5 is also played, but getting the bishop out first is simpler.) [%cal Gc8f5] }
+4. Nf3 { The calm Short Variation. }
+( 4. Nc3 { A sharp try. } e6 5. g4 { White hunts the bishop with pawns. } Bg6 6. Nge2 c5 { Counterattack in the center: when White plays on the wing, strike in the middle. [%cal Gc5d4] } )
+4... e6 { Now ...e6 is fine: our bishop is already outside. }
+5. Be2 c5 { The main plan in the Advance: attack the base of White's chain at d4. [%cal Gc5d4] }
+6. Be3 cxd4 7. Nxd4 Ne7 { From e7 the knight can reroute to g6 or c6 to put pressure on e5, and it keeps the f-pawn free, so ...f6 stays possible to attack White's chain. }
+8. O-O Nbc6 { Both knights pressure d4 and e5. Plan: ...Nxd4, ...Ng6 or ...Qc7 to attack e5, then ...Be7 and ...O-O. [%cal Gc6e5] } *
+
+[Event "Caro-Kann Defence"]
+[ChapterName "Classical (3.Nc3 dxe4 4.Nxe4 Bf5)"]
+[Orientation "black"]
+
+1. e4 c6 2. d4 d5 3. Nc3
+( 3. Nd2 dxe4 4. Nxe4 { Exactly the same position as after 3.Nc3. } )
+3... dxe4 { Give up the center for a moment to develop with tempo. }
+4. Nxe4 Bf5 { The Classical: develop the bishop with tempo on the e4-knight. [%cal Gf5e4] }
+5. Ng3 Bg6 { The bishop keeps the diagonal. }
+6. h4 { White threatens h5 to trap our bishop! [%cal Rh4h5] } h6 { Gives the bishop the h7 square. }
+7. Nf3 Nd7 { Covers e5 so White's knight cannot jump there. [%csl Ge5] }
+8. h5 Bh7 9. Bd3 Bxd3 { Trade off White's best attacking piece. }
+10. Qxd3 e6 { The classic Caro-Kann structure: solid pawns on c6 and e6. }
+11. Bf4 Ngf6 12. O-O-O Be7 { Black plans ...O-O (or ...Qa5 and ...O-O-O) and later ...c5 to free the position. Very solid and hard to crack. } *
+
+[Event "Caro-Kann Defence"]
+[ChapterName "Exchange Variation (3.exd5 cxd5 4.Bd3)"]
+[Orientation "black"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 { Recapture with the c-pawn: symmetrical structure, the c-file is half-open for us. }
+4. Bd3 { The real Exchange Variation (4.c4 is the Panov, see next chapter). } Nc6 { Pressure on d4. }
+5. c3 Nf6 6. Bf4 Bg4 { Active! Our bishop gets out and pins the queen... and prepares ...e6. [%cal Gg4d1] }
+7. Qb3 { White attacks b7 and d5. } Na5 { Gains time on the queen. [%cal Ga5b3] }
+8. Qa4+ Bd7 9. Qc2 e6 { A comfortable position: Black's pieces are well placed and the minority attack with ...b5-b4 is a typical plan. } 10. Nf3 Qb6 { Pressure on b2 and d4. } *
+
+[Event "Caro-Kann Defence"]
+[ChapterName "Panov Attack (4.c4)"]
+[Orientation "black"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 { The Panov-Botvinnik Attack: White accepts an isolated d-pawn for active piece play. } Nf6
+5. Nc3 e6 { Solid: we let White have the isolated pawn. } 6. Nf3 Be7
+7. cxd5 Nxd5 { Now White has an isolated queen's pawn (IQP) on d4. [%csl Rd4] }
+8. Bd3 Nc6 9. O-O O-O 10. Re1 Bf6 { Classic plan against an IQP: blockade d5, trade pieces, and attack d4. Every trade brings Black closer to a good endgame. [%cal Gf6d4,Gc6d4] } *
+
+[Event "Caro-Kann Defence"]
+[ChapterName "Two Knights (2.Nc3 d5 3.Nf3)"]
+[Orientation "black"]
+
+1. e4 c6 2. Nc3 d5 3. Nf3 Bg4 { Pin the knight, then trade it. [%cal Gg4d1] }
+4. h3 Bxf3 { We give the bishop pair but get a solid center and quick development. } 5. Qxf3 e6
+6. d3 Nf6 7. Bd2 Nbd7 { Black develops calmly. Plans: ...Bc5 or ...Be7, castle, and ...e5 or ...d4 depending on White's setup. } *

@@ -1,0 +1,44 @@
+{
+  "name": "chess-trainer",
+  "version": "1.0.0",
+  "description": "Opening trainer: learn repertoires with spaced repetition, play against Stockfish.",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,green \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch --disable-warning=ExperimentalWarning server/index.ts",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node --disable-warning=ExperimentalWarning server/index.ts",
+    "typecheck": "tsc --noEmit",
+    "validate-seeds": "node --disable-warning=ExperimentalWarning scripts/validate-seeds.ts",
+    "postinstall": "node scripts/copy-stockfish.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mgruen15/chess-trainer.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mgruen15/chess-trainer/issues"
+  },
+  "homepage": "https://github.com/mgruen15/chess-trainer#readme",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-chessboard": "^5.12.4",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "stockfish": "^19.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "private": true
+}

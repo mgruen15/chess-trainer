@@ -1,0 +1,39 @@
+[Event "London System"]
+[ChapterName "Against ...d5 and ...e6"]
+[Orientation "white"]
+
+{ The London System: the same reliable setup against almost everything. Pawns d4, e3, c3; pieces Bf4, Nf3, Nbd2, Bd3; then castle and often Ne5. It is easy to learn and leads to healthy middlegames. }
+1. d4 { Occupies the center; the d4-pawn is protected by the queen. } d5
+2. Bf4 { The modern move order: bishop out first, BEFORE e3 locks it in. [%cal Gc1f4] } Nf6
+3. e3 { Now the pawn triangle d4-e3 (and later c3) gives a rock-solid center. } e6
+( 3... c5 { Black strikes immediately at d4. } 4. c3 { Supports d4. In the London we answer ...c5 with c3 almost every time. } Nc6 5. Nd2 { The modern order: Nd2 before Nf3 keeps the queen's path to b3 open. } Qb6 { Black attacks b2. } 6. Qb3 { Meet queen with queen: b2 is defended and if Black trades, our a-file opens. } c4 7. Qxb6 axb6 8. Ngf3 { A calm endgame-like position with easy development. Plan: Be2, O-O, and later e4 or b3 to undermine c4. } )
+4. Nf3 c5 5. c3 { The full London pyramid: d4 is supported twice. [%csl Gd4,Ge3,Gc3] } Nc6
+6. Nbd2 { Covers e4 and keeps open the option of Qb3. } Bd6 { Black offers to trade bishops. }
+7. Bg3 { We keep our bishop. If Black takes on g3, we recapture hxg3 and the h-file opens for our rook. [%cal Gh1h7] } O-O
+8. Bd3 { The bishop points at h7. Classic attacking ideas: Ne5, f4, Qf3/h3. [%cal Gd3h7] } b6
+9. Ne5 { The typical London outpost knight. It is supported by d4 and can be reinforced by f4. [%csl Ge5] } Bb7
+10. f4 { The "Stonewall"-like reinforcement: e5 is secure and a kingside attack with Rf3-h3 or g4-g5 becomes possible. } Ne7
+11. O-O { Castled with a strong, safe position. Black's counterplay on the queenside is slow. } *
+
+[Event "London System"]
+[ChapterName "Against the King's Indian setup"]
+[Orientation "white"]
+
+{ When Black fianchettoes with ...g6 and ...Bg7, the bishop on g7 bites on granite: our d4 pawn is well protected. Black will usually try ...d6 and ...e5. }
+1. d4 Nf6 2. Bf4 { Same idea as always: bishop out before e3. } g6
+3. e3 Bg7 4. Nf3 O-O
+5. Be2 { Against the King's Indian setup the bishop stands well on e2: Black is going to play ...e5 and ...Nh5 ideas, so we keep it simple. } d6
+6. h3 { An important little move: it gives our f4-bishop a retreat on h2, so ...Nh5 or ...e5 never wins it. [%csl Gh2] } Nbd7
+7. O-O e5 { Black finally pushes ...e5 with tempo on our bishop. }
+8. Bh2 { The bishop retreats to h2 and keeps pressing e5. This is why we played h3. [%cal Gh2e5] } Re8
+9. c4 { Grabs space on the queenside. Typical follow-ups: Nc3, b4 and a slow queenside expansion. } *
+
+[Event "London System"]
+[ChapterName "Against early ...c5 and ...Qb6"]
+[Orientation "white"]
+
+{ An early ...c5 followed by ...Qb6 is Black's most annoying try: it hits b2 while our bishop has left c1. Know the counterpunch. }
+1. d4 Nf6 2. Bf4 c5 3. e3 Qb6 { Attacks b2, which is no longer defended by the c1-bishop. [%cal Rb6b2] }
+4. Nc3 { Ignore it and develop! Now taking on b2 is risky for Black. } Qxb2
+( 4... cxd4 5. exd4 { Recapture toward the center. The e-file opens for our pieces and our development is smooth. } d6 6. Nf3 { Natural development; Bd3, O-O and Re1 follow. } )
+5. Nb5 { The point: Nc7+ is threatened, forking king and rook. [%cal Rb5c7] } Na6 { The only good way to cover c7. Black's queen is far away on b2 and we will gain lots of time with Rb1 and Nf3. } *

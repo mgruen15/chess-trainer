@@ -1,0 +1,54 @@
+[Event "Italian Game"]
+[ChapterName "Giuoco Pianissimo (3...Bc5)"]
+[Orientation "white"]
+
+{ The Italian Game: quick development, pressure on f7 and a slow, flexible build-up. Your setup in almost every line is the same: Bc4, c3, d3, O-O, Re1, Nbd2-f1-g3, often a4 and h3. Learn the plans, not just the moves. }
+1. e4 { Occupies the center and opens lines for the queen and the light-squared bishop. [%cal Gd1h5,Gf1a6] } e5
+2. Nf3 { Develops toward the center with tempo: the knight attacks e5. [%cal Gf3e5] } Nc6 { The most natural defence of e5. }
+3. Bc4 { The Italian bishop. It points at f7, the weakest square in Black's camp because only the king defends it. [%cal Gc4f7] } Bc5 { The Giuoco Piano ("quiet game"): Black mirrors us and also eyes f2. }
+4. c3 { Two jobs: it prepares d4 one day, and it gives our bishop a retreat path via c2 in case Black plays ...Na5. It also takes d4 away from the c6-knight. [%cal Gc3d4] } Nf6 { Attacks e4. }
+5. d3 { The modern, slow approach (Giuoco Pianissimo). 5.d4 leads to forcing tactics; with d3 we simply protect e4 and keep the tension for later. [%cal Gd3e4] } d6
+( 5... O-O 6. O-O d6 7. Re1 { Same plan: rook to e1, then Nbd2-f1-g3. } )
+6. O-O { King safety first. The rook is coming to e1. } O-O
+7. Re1 { Supports e4 and frees f1 for the knight maneuver Nbd2-f1-g3. [%cal Gb1d2,Gd2f1,Gf1g3] } a6 { Black prepares ...Ba7 so the bishop cannot be harassed by d4 or b4. }
+8. a4 { Gains queenside space, prevents ...b5 and gives our bishop the a2 square as a retreat. [%cal Ga4a5] } Ba7
+9. h3 { Prevents ...Bg4 (pinning our knight) and ...Ng4 (jumping onto f2). A typical prophylactic Italian move. [%csl Gg4] } h6 { Black does the same thing on the other side. }
+10. Nbd2 { Starting the famous maneuver: d2 → f1 → g3 and then maybe f5 or h4. [%cal Gd2f1,Gf1g3,Gg3f5] } Re8
+11. Nf1 Be6 { Black offers to trade our good bishop. }
+12. Bxe6 { We accept: after the rook recaptures, Black's position is a bit more passive and we continue with Ng3 and d4 at the right moment. } Rxe6
+13. Ng3 { The knight eyes f5 and h5. Later plans: d4 in the center, or b4-b5 on the queenside. } *
+
+[Event "Italian Game"]
+[ChapterName "Two Knights Defence (3...Nf6)"]
+[Orientation "white"]
+
+{ 3...Nf6 is an invitation to sharp play (4.Ng5 leads to the Fried Liver complications). We keep it simple and safe with 4.d3 and the same Italian setup. }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 { The Two Knights Defence: Black counterattacks e4 instead of copying us. [%cal Rf6e4] }
+4. d3 { Quietly protects e4. No gambits, no forced lines: we just play the Italian structure. } Be7
+( 4... Bc5 5. c3 d6 6. O-O O-O 7. Re1 { This transposes straight into the Giuoco Pianissimo chapter. } )
+( 4... h6 { Stops Ng5 ideas. } 5. O-O d6 6. c3 { Same setup as always: c3, Re1, Nbd2. } )
+5. O-O O-O 6. Re1 d6 7. c3 { Again c3: it prepares d4 and keeps a retreat square for the bishop. } Na5 { Black hunts our strong bishop. }
+8. Bb5 { The bishop dodges with tempo-free safety. Note why c3 mattered: the bishop will drop back to c2. } a6
+9. Ba4 b5
+10. Bc2 { Thanks to c3, the bishop lives on c2 and still points at the kingside. [%cal Gc2h7] } c5 { Black gains queenside space; the a5-knight wants to come back via c6. }
+11. Nbd2 Nc6 12. Nf1 { The standard maneuver again: Nf1-g3 (or e3), then a plan with d4 or Ng3-f5. [%cal Gf1g3,Gg3f5] } *
+
+[Event "Italian Game"]
+[ChapterName "Sidelines and traps on move 3"]
+[Orientation "white"]
+
+{ Two typical third moves you will meet in club games. }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 { The Hungarian Defence: solid but passive. }
+( 3... Nd4 { The Blackburne Shilling trap. Black leaves e5 hanging on purpose. } 4. Nxd4 { Correct! Do NOT play 4.Nxe5? Qg5! which hits both the knight and g2. After 5.Nxf7?? Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3# White is mated. [%cal Rd8g5] } exd4 5. O-O { Simple development. Black's pawn on d4 is a weakness and we are clearly better. } )
+4. d4 { Against passive play, take the center immediately. [%cal Gd4e5] } d6
+( 4... exd4 5. Nxd4 { Our knight is beautifully centralized and we have a free hand. } )
+5. d5 { Gains space and kicks the c6-knight. Black is cramped. } Nb8
+6. Bd3 { The bishop steps back behind the pawn chain; our plan is c4, Nc3, h3 and a slow squeeze. } *
+
+[Event "Italian Game"]
+[ChapterName "Black avoids 2...Nc6"]
+[Orientation "white"]
+
+1. e4 e5 2. Nf3 d6 { The Philidor Defence: solid, but it blocks the f8-bishop. }
+( 2... Nf6 { The Petrov: Black counterattacks e4. } 3. Nxe5 { Take the pawn first. } d6 { The only good move. Beware: after 3...Nxe4? 4.Qe2! Nf6?? 5.Nc6+ is a discovered attack that wins the queen. } 4. Nf3 Nxe4 5. d4 { The classical main line: more space and quick development for White. } d5 6. Bd3 { Development with an eye on the e4-knight and the kingside. } )
+3. d4 { The Philidor is passive, so we grab the center right away. } Nf6 4. Nc3 { Develops and defends e4. } Nbd7 5. Bc4 { The bishop goes to its favourite diagonal, aiming at f7 again. [%cal Gc4f7] } Be7 6. O-O O-O { Normal development; we have more space and easy play. } *
